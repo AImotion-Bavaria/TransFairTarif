@@ -1,0 +1,9 @@
+# Farben aus dem TransFairTarif-Logo
+[theme]
+base = "light"
+primaryColor = "#2F4470"              # Liniennetz-Blau (Buttons, Schieberegler)
+backgroundColor = "#F3F5F9"           # heller Seitenhintergrund
+secondaryBackgroundColor = "#E6EAF2"  # Eingabefelder, Upload-Feld
+textColor = "#121A2E"                 # Navy des Logos
+borderColor = "#D5DBE6"
+baseRadius = "10px"
