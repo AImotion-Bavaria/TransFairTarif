@@ -4,12 +4,12 @@
 
 # TransFairTarif
 
-TransFairTarif ist eine Web-App zum Vergleich von Tarifszenarien im öffentlichen
-Verkehr. Sie bewertet jedes Szenario nach **Einfachheit** und **Fairness** und
+TransFairTarif ist ein prototypisches Tool zum Vergleich von Tarifszenarien im öffentlichen
+Verkehr. Es bewertet jedes Szenario nach **Einfachheit** und **Fairness** und
 zeigt, welche Szenarien **Pareto-effizient** sind. Bei diesen Szenarien ist kein
 anderes in beiden Kriterien zugleich besser.
 
-Die App ist mit [Streamlit](https://streamlit.io) gebaut und läuft lokal im Browser.
+Das Tool ist mit [Streamlit](https://streamlit.io) gebaut und läuft lokal im Browser.
 
 ## Funktionen
 
@@ -57,7 +57,7 @@ pip install -r requirements.txt
 streamlit run app_TFT.py
 ```
 
-Die App öffnet sich unter <http://localhost:8501>.
+Das Tool öffnet sich unter <http://localhost:8501>.
 
 ## Eingabedaten
 
